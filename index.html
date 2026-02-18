@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lorem World — Niche Lorem Ipsum for Builders</title>
+  <meta name="description" content="Generate lorem ipsum text tailored to your niche. Bitcoin, SaaS, Government, Finance — filler text that feels familiar to your users.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1 class="logo">Lorem <span class="logo-accent">World</span></h1>
+      <p class="tagline">Filler text that speaks your language.</p>
+    </header>
+
+    <main class="controls">
+      <div class="control-row">
+        <div class="control-group">
+          <label for="topic">Topic</label>
+          <select id="topic">
+            <option value="bitcoin">Bitcoin</option>
+            <option value="government">Public Service / Gov</option>
+            <option value="saas" selected>B2B SaaS</option>
+            <option value="finance">Economics / Finance</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label for="paragraphs">Paragraphs</label>
+          <select id="paragraphs">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3" selected>3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="7">7</option>
+            <option value="8">8</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label for="format">Format</label>
+          <select id="format">
+            <option value="plain">Plain Text</option>
+            <option value="html">HTML</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="control-row slider-row">
+        <div class="control-group slider-group">
+          <label for="intensity">Themed Intensity</label>
+          <div class="slider-container">
+            <span class="slider-label-left">Classic Lorem</span>
+            <input type="range" id="intensity" min="1" max="5" value="3" step="1">
+            <span class="slider-label-right">Full Themed</span>
+          </div>
+          <div class="slider-ticks">
+            <span>1</span>
+            <span>2</span>
+            <span>3</span>
+            <span>4</span>
+            <span>5</span>
+          </div>
+        </div>
+      </div>
+
+      <button id="generate" class="btn-generate">Generate</button>
+    </main>
+
+    <section class="output-section">
+      <div class="output-header">
+        <span class="output-label">Output</span>
+        <button id="copy" class="btn-copy" title="Copy to clipboard">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+          </svg>
+          <span id="copy-text">Copy</span>
+        </button>
+      </div>
+      <div id="output" class="output-area">
+        <p class="placeholder-text">Hit "Generate" to create your ipsum text.</p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>
+        Built for builders who care about details.
+        <a href="#" id="donate-link" class="footer-link">Buy me a coffee</a> ·
+        <a href="https://github.com" class="footer-link" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
